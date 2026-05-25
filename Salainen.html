@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pelivalikko projektit</title>
+<style>
+body {
+  font-family: Arial;  
+  text-align: center;
+  background: #222;
+  color: white;
+}
+button {
+  padding: 10px 15px;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+let correctCode = "156178"; 
+
+let userCode = prompt("Syötä salainen koodi:");
+
+if(userCode === null || userCode !== correctCode){
+  alert("Pääsy estetty! PS. Kannattaa kokeilla Alien Hyökkäys Simulaattoria");
+  window.location.href = "index.html";
+}
+</script>
+
+<h1>Tämä on projekti sivu!</h1>
+<h2>Tällä sivulla ei ole pelejä vaan muita projekteja joita teen.</h2>
+
+<p>Tiesitkö että joissain peleissä on huijauskoodeja?</p>
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">Pelivalikon salaisuudet</a>
+<p>Yläpuolella linkki Youtube videoon jossa näytetään kaikki huijauskoodit.</p>
+  
+  <a href="Koodi.html">
+    <button class="valikko" style="transition: all 0.3s ease; position:absolute; top:300px; left:530px; padding:10px 14px; font-size:16px; cursor:pointer;">Pelivalikon Kääntäjä ➡️</button>
+  </a>
+  
+  <a href="BruhGPT.html">
+    <button class="valikko" style="transition: all 0.3s ease; position:absolute; top:360px; left:570px; padding:10px 14px; font-size:16px; cursor:pointer;">BruhGPT ➡️</button>
+  </a>
+
+<br>
+<br>
+<br>
+
+  <a href="index.html">
+    <button class="valikko" style="transition: all 0.3s ease; position:absolute; top:550px; right:530px; padding:10px 14px; font-size:16px; cursor:pointer;">⬅️ Takaisin Pelivalikkoon</button>
+  </a>
+
+</body>
+</html>
